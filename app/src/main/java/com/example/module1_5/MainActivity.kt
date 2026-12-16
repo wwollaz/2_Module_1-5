@@ -51,7 +51,7 @@ fun Hello(name: String?) {
 
 @Preview(
     showSystemUi = true,
-    device = "spec:width=411dp,height=891dp"
+    device = "spec:width=360dp,height=640dp"
 )
 @Composable
 fun Portrait() {
@@ -60,7 +60,7 @@ fun Portrait() {
 
 @Preview(
     showSystemUi = true,
-    device = "spec:width=891dp,height=411dp"
+    device = "spec:width=640dp,height=360dp"
 )
 @Composable
 fun Landscape() {
