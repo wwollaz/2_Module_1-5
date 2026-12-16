@@ -31,6 +31,52 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+
+// 1-2 number
+@Composable
+fun Hello(name: String?) {
+    Text(
+        text = if (name == null) {
+            "имя не задано"
+        } else {
+            "привет, $name"
+        }
+    )
+}
+
+@Preview(
+    showSystemUi = true,
+    device = "spec:width=411dp,height=891dp"
+)
+@Composable
+fun Portrait() {
+    Hello("aaaaa")
+}
+
+@Preview(
+    showSystemUi = true,
+    device = "spec:width=891dp,height=411dp"
+)
+@Composable
+fun Landscape() {
+    Hello("bbbbb")
+
+}
+
+@Preview(
+    showSystemUi = true,
+    device = "spec:width=200dp,height=200dp,isRound=true"
+)
+@Composable
+fun Round() {
+    Box(
+        modifier = Modifier.fillMaxSize().background(Color.Yellow)
+    ) {
+        Hello("ccccc")
+    }
+}
+
+
 // 1
 @Preview(showSystemUi = true)
 @Composable
